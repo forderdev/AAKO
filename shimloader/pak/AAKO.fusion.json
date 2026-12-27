@@ -1,0 +1,8 @@
+{
+  "patch": {
+    "list_props": {
+      // Coloured Kerfur-Os are hidden from the sandbox spawn menu unless you are flying.
+      "kerfurO_o": { "hidden": false }
+    }
+  }
+}
