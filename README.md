@@ -29,7 +29,7 @@ AAKO needs [FusionFix](https://thunderstore.io/c/voices-of-the-void/p/forder/Fus
 
 Don't uninstall AAKO while there is a Kerfur-O orange++ in your save. The game can't load the robot without the mod.
 
-The angry expression, the faster turning, the meow and the metal sound come from a small Lua script. If you disable the script, the robot still works without those four.
+The angry expression, the faster turning and the metal sound come from a small Lua script. If you disable the script, the robot still works without those three.
 
 ## Credits
 

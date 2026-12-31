@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- The first meow after you turn the robot on is the deeper one now. It used to be the same as on a normal Kerfur-O.
+- The face is angry as soon as the robot appears. It used to take up to two seconds.
+
 ## 1.1.0
 
 - Crafting and spawning work again. The robot was missing because AAKO needed Fusion, and Fusion doesn't run on 0.9 anymore. AAKO uses FusionFix 1.0.0 now.
